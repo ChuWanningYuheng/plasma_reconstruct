@@ -1,0 +1,9 @@
+Мы знаем, что центр области перенесен к центру двигателя. Цкентр двигателя в системе координат изображения задан массивом centers. 
+Значит, доля области над двигателем это centers[1]/img_res[1], доля области слева от двигателя это centers[0]/img_res[0]
+
+nx = int(round(X / voxel_size))
+ny = int(round(Y / voxel_size))
+nz = int(round(Z / voxel_size))
+xs = (np.arange(nx) + 0.5) * voxel_size - x_shift #Мы создаём массив координатов центров вокселя, смещая начало координат в центр пространства 
+ys = (np.arange(ny) + 0.5) * voxel_size
+zs = (np.arange(nz) + 0.5) * voxel_size

@@ -1,0 +1,8 @@
+Image 0: deviation angle = -90.00 degrees
+Image 0: engine center = (485, 1473)
+Image 0: engine axis angle = 90.00°
+
+Image 1: deviation angle = 96.81 degrees
+Image 1: engine center = (614.18017578125, 2408.037841796875)
+Image 1: engine axis angle = 176.67°
+
